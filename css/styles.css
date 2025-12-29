@@ -41,7 +41,7 @@ h2 span {
     margin-bottom: 40px;
 }
 
-#generate-el {
+.generate-el {
     background-color: #10B981;
     border: none;
     color: white;
